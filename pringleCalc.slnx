@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="pringleCalc.vcxproj" />
+  <Project Path="pringleCalc.vcxproj" Id="b43f4cc6-2176-42bb-aec1-5dbdc543aa7d" />
 </Solution>

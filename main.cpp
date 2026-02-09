@@ -13,7 +13,7 @@ double userinput() {
 void main() {
 	double val = userinput(); // left as double for precision
 	cout << "You can buy " << val << " pringle cans, considering they are 1.95 each";
-
+	cin >> val;
 
 
 

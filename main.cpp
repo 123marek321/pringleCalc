@@ -15,8 +15,4 @@ void main() {
 	cout << "You can buy " << val << " pringle cans, considering they are 1.95 each";
 	cin >> val;
 
-
-
-
-
 }
